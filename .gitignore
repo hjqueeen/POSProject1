@@ -1,0 +1,14 @@
+# Ignore Visual Studio cache and build files
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.log
+*.obj
+*.pdb
+*.exe
+*.dll
+*.ipch
+*.db
+Debug/
+Release/

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="POSProject1/POSProject1.vcxproj" Id="8a02ffee-b8af-4456-ac97-e72ca5c8266a" />
+</Solution>
